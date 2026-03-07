@@ -77,6 +77,10 @@ const styles = StyleSheet.create({
   favoriteInactive: {
     color: "gray",
   },
+
+  spaceContainer: {
+    marginVertical: 6,
+  },
 });
 
 export default styles;
